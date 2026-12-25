@@ -1,2 +1,49 @@
-# Christmas
-3D particle Christmas tree card for Liu Wei
+# Christmas · 3D 粒子圣诞树（刘伟 定制版）
+
+粉色发光粒子圣诞树：会旋转、会发光，树顶是粒子爱心，缠绕螺旋光带。这一版已经去掉所有按钮（自定义 / 隐藏代码 / 重播 / 暂停）和平台右下角的「豆包AI生成」角标，左侧代码区永久隐藏，打开就是干净的「树 + 祝福语」画面。
+
+## 当前祝福内容
+
+- 英文标题：`Merry Christmas`
+- 收件人：`TO: 刘伟`
+- 正文：
+
+```
+圣诞快乐！
+但愿这个冬天，爱与好运同在，
+在无法预料的未来里，
+平安就好。
+祝眉目舒展，顺问冬安。
+```
+
+## 在线链接（可直接发微信）
+
+- GitHub Pages（现在可直接打开）：https://yjj666314.github.io/Christmas/
+- 短链（需先去 QQ 邮箱点 Surge 验证邮件后生效）：https://christmas26.surge.sh
+- 原始链接（备用）：https://4mrpjjpqmkyjd.doubao.link/app/app_17mp5txthtn
+
+1. 把在线链接直接发给好友（也可以发到朋友圈 / 群聊）。
+2. 对方点开就能看，不用登录、不用安装，手机竖屏会自动变成「树在上、祝福在下」。
+3. 如果对方在电脑打开，画面是「树在中间、祝福在右边」，直接拖拽就能旋转。
+
+## 文件说明
+
+| 文件 | 说明 |
+|---|---|
+| `index.html` | 完整网页 + 全部源码，单文件（约 0.9 MB，3D 引擎和内嵌字体都已压缩到只保留用到的字，断网也能打开） |
+| `预览图-桌面.png` | 电脑端效果预览 |
+| `预览图-手机.png` | 手机竖屏效果预览 |
+| `README.md` | 本说明 |
+
+## 以后想改文字 / 颜色
+
+- 文字：用记事本或 VS Code 打开 `index.html`，搜索 `DEFAULT_TO`（收件人）和 `DEFAULT_BODY`（正文）直接改。标题是 `DEFAULT_TITLE`。
+- 颜色：搜索 `const THEME_PRESETS`，把第一个 `sakura`（樱花粉）改成其他主题的字段值即可（如 `frost` 极光冰蓝、`gold` 香槟鎏金等），或者直接把 `sakura` 里的颜色值换掉。
+- 只能本地看的话，直接双击 `index.html` 用浏览器打开即可，不需要联网。
+
+## 开源来源与署名
+
+- 原版：蜘蛛侦探《单文件手搓 3D 粒子圣诞树：支持自由换色、SVG 挂饰与防剧透专属分享链接》
+  - 文章：https://vebio.org/articles/christmas-tree-interactive/
+  - 演示：https://vebio.org/demos/christmas-tree/index.html
+- 本文件在原版单文件基础上做了「国内可打开」适配（内联 three.js r169 与字体），并按需求隐藏了全部操作按钮与代码区、写入了定制祝福语；画面与交互动效未改动。转载或二次创作请保留原作者署名。
