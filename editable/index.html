@@ -7492,16 +7492,17 @@ btnShareLink.addEventListener('click', async () => {
 
   const hasCustom = Object.keys(payload).length > 0;
   const encoded = hasCustom ? await encodeSharePayload(payload) : '';
-  const baseUrl = `${window.location.origin}${window.location.pathname}`;
-  const shareUrl = encoded ? `${baseUrl}#s=${encoded}` : baseUrl;
+  const shareBaseUrl = 'https://yjj666314.github.io/Christmas/';
+  const shareUrl = encoded ? `${shareBaseUrl}#s=${encoded}` : shareBaseUrl;
+  const selfBaseUrl = `${window.location.origin}${window.location.pathname}`;
 
   try {
     await navigator.clipboard.writeText(shareUrl);
-    showToast('已复制加密压缩专属链接');
+    showToast('已复制专属链接（对方只能看不能改）');
   } catch {
-    showToast('专属链接已生成至地址栏');
+    showToast('专属链接已生成（对方只能看不能改）');
   }
-  window.history.replaceState(null, '', shareUrl);
+  window.history.replaceState(null, '', encoded ? `${selfBaseUrl}#s=${encoded}` : selfBaseUrl);
 });
 
 (async function initFromShareUrl() {
